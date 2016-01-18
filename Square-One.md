@@ -24,6 +24,7 @@ If we want each of the motors to go backwards then we do the opposite, obviously
   
   
 If we want the robot to turn like a tank to the right then we would tell the motors:  
+  
 Motor 1 : GO FORWARD  (Top Left)  
 Motor 2 : GO BACKWARD  (Top Right)  
 Motor 3 : GO FORWARD  (Bottom Left)  
