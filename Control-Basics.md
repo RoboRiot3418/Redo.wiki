@@ -1,4 +1,13 @@
 So now that you know that motors have numbers assigned to them, did you know that controllers also have numbers assigned to them?
 
 Imagine a game controller please.
-![](http://www.firebrandx.com/progress/snescontrollerprogress.jpg)
+![](http://www.firebrandx.com/progress/snescontrollerprogress.jpg)  
+  
+On this controller you have a blue, green, red, and yellow button.  These are also known as X Y A B.  
+
+To a computer however these are seen as 1 2 3 4.  
+
+So when you press a button on the controller hooked up to your Nintendo, the Nintendo says:  
+"BUTTON 3 HAS BEEN PRESSED"  
+"BUTTON 3 IS ASSIGNED TO JUMP"  
+"MAKE THE CHARACTER JUMP"  
