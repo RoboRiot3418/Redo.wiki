@@ -14,7 +14,17 @@ Wheel 4 --- Motor 4
 We want each of these to go in the same direction so what we tell the computer is   
   When the stick is pushed forward:  
 
-Motor 1 : GO FORWARD  
-Motor 2 : GO FORWARD  
-Motor 3 : GO FORWARD  
-Motor 4 : GO FORWARD
+Motor 1 : GO FORWARD  (Top Left)  
+Motor 2 : GO FORWARD  (Top Right)  
+Motor 3 : GO FORWARD  (Bottom Left)  
+Motor 4 : GO FORWARD  (Bottom Right)  
+  
+  
+If we want each of the motors to go backwards then we do the opposite, obviously.
+  
+  
+If we want the robot to turn like a tank to the right then we would tell the motors:  
+Motor 1 : GO FORWARD  (Top Left)  
+Motor 2 : GO BACKWARD  (Top Right)  
+Motor 3 : GO FORWARD  (Bottom Left)  
+Motor 4 : GO BACKWARD (Bottom Right) 
