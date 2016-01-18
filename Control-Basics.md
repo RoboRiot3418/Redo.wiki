@@ -11,3 +11,8 @@ So when you press a button on the controller hooked up to your Nintendo, the Nin
 "BUTTON 3 HAS BEEN PRESSED"  
 "BUTTON 3 IS ASSIGNED TO JUMP"  
 "MAKE THE CHARACTER JUMP"  
+  
+  
+It's really as simple as that.  But what does this have to do with controlling a motor then?  
+  
+Well, when you press on a joy stick, unlike a button, it does not have a set ON or OFF (aka True / False).  A joystick has a range from -1 to 1 and every decimal (aka Doubles
