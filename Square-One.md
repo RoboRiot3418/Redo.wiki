@@ -1,41 +1,14 @@
-package org.usfirst.frc.team3418.robot;
+So how do we make robots go?  What makes the motors run and what makes the gears turn?
 
-import edu.wpi.first.wpilibj.IterativeRobot;
-import edu.wpi.first.wpilibj.Solenoid;
+Well first you need to know that every motor or clamp or pneumatic on the robot is assigned a number.  
+  
+The computer uses that number to identify which thingy it wants to communicate with.  
 
-/**
- * The VM is configured to automatically run this class, and to call the
- * functions corresponding to each mode, as described in the IterativeRobot
- * documentation. If you change the name of this class or the package after
- * creating this project, you must also update the manifest file in the resource
- * directory.
- */
-public class Robot extends IterativeRobot {
-    /**
-     * This function is run when the robot is first started up and should be
-     * used for any initialization code.
-     */
+Lets say that you have a four wheeled robot that has 4 different motors attached to each wheel.  
 
-    public void robotInit() {
-
-    }
-
-    /**
-     * This function is called periodically during autonomous
-     */
-    public void autonomousPeriodic() {
-
-    }
-
-    /**
-     * This function is called periodically during operator control
-     */
-    public void teleopPeriodic() {
-        
-    	
-    	
-    	
-    	
-    	
-    	
-    	
+Wheel 1 --- Motor 1             Wheel 2 --- Motor 2  
+  
+  
+  
+  
+Wheel 3 --- Motor 3             Wheel 4 --- Motor 4
